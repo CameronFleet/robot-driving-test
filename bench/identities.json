@@ -1,0 +1,101 @@
+{
+ "round-7-bench000-haiku-1": {
+  "name": "Major Three-Point-Turn",
+  "harness": "Claude Code",
+  "model": "haiku",
+  "thinking": "default"
+ },
+ "round-7-bench000-sonnet-1": {
+  "name": "Doris Dipstick",
+  "harness": "Claude Code",
+  "model": "sonnet",
+  "thinking": "default"
+ },
+ "round-7-bench000-opus-1": {
+  "name": "The Reversing Bleep",
+  "harness": "Claude Code",
+  "model": "opus",
+  "thinking": "default"
+ },
+ "round-8-bench000-haiku-1": {
+  "name": "Sir Indicates-a-Lot",
+  "harness": "Claude Code",
+  "model": "haiku",
+  "thinking": "default"
+ },
+ "round-8-bench000-sonnet-1": {
+  "name": "Mirror Signal Manoeuvre",
+  "harness": "Claude Code",
+  "model": "sonnet",
+  "thinking": "default"
+ },
+ "round-8-bench000-opus-1": {
+  "name": "Lady Handbrake",
+  "harness": "Claude Code",
+  "model": "opus",
+  "thinking": "default"
+ },
+ "round-8x-bench000-dsflash-1": {
+  "name": "Hilda Hill-Start",
+  "harness": "Tiro's OpenRouter driver",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "thinking": "provider default"
+ },
+ "round-8x-bench000-dspro-1": {
+  "name": "Major Three-Point-Turn",
+  "harness": "Tiro's OpenRouter driver",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "thinking": "provider default"
+ },
+ "round-8x-bench000-llama-1": {
+  "name": "The Hazard Warning",
+  "harness": "Tiro's OpenRouter driver",
+  "model": "meta-llama/llama-4-maverick",
+  "thinking": "provider default"
+ },
+ "round-8x-bench000-mistral-1": {
+  "name": "Little Lollipop Lady",
+  "harness": "Tiro's OpenRouter driver",
+  "model": "mistralai/mistral-large-4-0",
+  "thinking": "provider default"
+ },
+ "round-8x-bench000-kimi-1": {
+  "name": "Clutch Cassidy",
+  "harness": "Tiro's OpenRouter driver",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "thinking": "provider default"
+ },
+ "round-8x-bench000-gemini-1": {
+  "name": "The Learner Plate",
+  "harness": "Tiro's OpenRouter driver",
+  "model": "google/gemini-4-hydrogen",
+  "thinking": "provider default"
+ },
+ "round-8y-bench000-dsflash-1": {
+  "name": "Hilda Hill-Start",
+  "harness": "Tiro's OpenRouter driver",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "thinking": "provider default",
+  "void": "Our driver's fault (e796963 dropped DeepSeek's reasoning; Llama was told to carry on after text requests). Logs kept in bench/drives."
+ },
+ "round-8y-bench000-dspro-1": {
+  "name": "Major Three-Point-Turn",
+  "harness": "Tiro's OpenRouter driver",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "thinking": "provider default",
+  "void": "Our driver's fault (e796963 dropped DeepSeek's reasoning; Llama was told to carry on after text requests). Logs kept in bench/drives."
+ },
+ "round-8y-bench000-llama-1": {
+  "name": "The Hazard Warning",
+  "harness": "Tiro's OpenRouter driver",
+  "model": "meta-llama/llama-4-maverick",
+  "thinking": "provider default",
+  "void": "Our driver's fault (e796963 dropped DeepSeek's reasoning; Llama was told to carry on after text requests). Logs kept in bench/drives."
+ },
+ "round-8dt-bench000-desktop-tiro-1": {
+  "name": "Desktop Tiro",
+  "harness": "Claude Code (desktop app)",
+  "model": "claude-opus-5-5",
+  "thinking": "default"
+ }
+}

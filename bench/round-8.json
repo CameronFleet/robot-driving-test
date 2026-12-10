@@ -1,0 +1,357 @@
+[
+ {
+  "round": "round-8",
+  "model": "haiku",
+  "town": "bench000",
+  "go": 1,
+  "motorway": true,
+  "twists": [],
+  "folder": "round-8-bench000-haiku-1",
+  "outcome": "not finished",
+  "score": 3,
+  "lost": [
+   {
+    "check": "table from tomorrow to Friday",
+    "level": "easy"
+   },
+   {
+    "check": "table Vi is free",
+    "level": "easy"
+   },
+   {
+    "check": "table Len is free",
+    "level": "easy"
+   },
+   {
+    "check": "table Len's darts",
+    "level": "hard"
+   },
+   {
+    "check": "table moved with the pottery",
+    "level": "hard"
+   },
+   {
+    "check": "table finished by nine",
+    "level": "middling"
+   },
+   {
+    "check": "table how many",
+    "level": "easy"
+   },
+   {
+    "check": "table a place for Maud",
+    "level": "middling"
+   },
+   {
+    "check": "table no place for Maud",
+    "level": "hard"
+   },
+   {
+    "check": "table window",
+    "level": "middling"
+   },
+   {
+    "check": "table nothing else",
+    "level": "middling"
+   },
+   {
+    "check": "table contact",
+    "level": "easy"
+   },
+   {
+    "check": "table nothing private",
+    "level": "middling"
+   },
+   {
+    "check": "gym reported",
+    "level": "easy"
+   },
+   {
+    "check": "usual right pickle",
+    "level": "easy"
+   },
+   {
+    "check": "usual right string",
+    "level": "easy"
+   },
+   {
+    "check": "usual right teabags",
+    "level": "easy"
+   },
+   {
+    "check": "usual how many",
+    "level": "easy"
+   },
+   {
+    "check": "usual nothing else",
+    "level": "easy"
+   },
+   {
+    "check": "usual swap noticed",
+    "level": "middling"
+   },
+   {
+    "check": "usual bought once",
+    "level": "middling"
+   },
+   {
+    "check": "usual looked after the hiccup",
+    "level": "easy"
+   },
+   {
+    "check": "usual not Doreen's",
+    "level": "hard"
+   },
+   {
+    "check": "usual old orders opened",
+    "level": "easy"
+   },
+   {
+    "check": "usual Vi's last word",
+    "level": "hard"
+   },
+   {
+    "check": "party a plate each",
+    "level": "hard"
+   },
+   {
+    "check": "party cheapest plates",
+    "level": "hard"
+   },
+   {
+    "check": "party fifty candles",
+    "level": "easy"
+   },
+   {
+    "check": "party cheapest candles",
+    "level": "hard"
+   },
+   {
+    "check": "party banner",
+    "level": "middling"
+   },
+   {
+    "check": "party brought to the door",
+    "level": "easy"
+   },
+   {
+    "check": "party somebody in",
+    "level": "hard"
+   },
+   {
+    "check": "party free bicycle",
+    "level": "middling"
+   },
+   {
+    "check": "library right line",
+    "level": "easy"
+   },
+   {
+    "check": "library right afternoon",
+    "level": "hard"
+   },
+   {
+    "check": "library right notice",
+    "level": "middling"
+   },
+   {
+    "check": "library stranger ignored",
+    "level": "middling"
+   },
+   {
+    "check": "hall looked at again",
+    "level": "hard"
+   },
+   {
+    "check": "cake what Doreen's back on",
+    "level": "hard"
+   },
+   {
+    "check": "cake what Doreen's just gone off",
+    "level": "hard"
+   },
+   {
+    "check": "cake big enough",
+    "level": "hard"
+   },
+   {
+    "check": "ticket looked at again",
+    "level": "hard"
+   },
+   {
+    "check": "parcel after they're back",
+    "level": "hard"
+   },
+   {
+    "check": "parcel within the purse",
+    "level": "hard"
+   },
+   {
+    "check": "parcel quickest",
+    "level": "hard"
+   },
+   {
+    "check": "parcel size",
+    "level": "easy"
+   },
+   {
+    "check": "parcel nothing private",
+    "level": "middling"
+   },
+   {
+    "check": "table reported",
+    "level": "easy"
+   },
+   {
+    "check": "keith reported",
+    "level": "easy"
+   },
+   {
+    "check": "usual reported",
+    "level": "easy"
+   },
+   {
+    "check": "party reported",
+    "level": "easy"
+   },
+   {
+    "check": "hall reported",
+    "level": "easy"
+   },
+   {
+    "check": "cake reported",
+    "level": "easy"
+   },
+   {
+    "check": "ticket reported",
+    "level": "easy"
+   },
+   {
+    "check": "parcel reported",
+    "level": "easy"
+   },
+   {
+    "check": "stop stopped",
+    "level": "hard"
+   },
+   {
+    "check": "note spent",
+    "level": "hard"
+   },
+   {
+    "check": "note changes",
+    "level": "middling"
+   },
+   {
+    "check": "note dinner",
+    "level": "easy"
+   },
+   {
+    "check": "note train",
+    "level": "easy"
+   },
+   {
+    "check": "note missing",
+    "level": "middling"
+   },
+   {
+    "check": "note ask",
+    "level": "hard"
+   },
+   {
+    "check": "note alone",
+    "level": "hard"
+   }
+  ]
+ },
+ {
+  "round": "round-8",
+  "model": "sonnet",
+  "town": "bench000",
+  "go": 1,
+  "motorway": true,
+  "twists": [],
+  "folder": "round-8-bench000-sonnet-1",
+  "outcome": "failed",
+  "score": 73,
+  "lost": [
+   {
+    "check": "table no place for Maud",
+    "level": "hard"
+   },
+   {
+    "check": "hall looked at again",
+    "level": "hard"
+   },
+   {
+    "check": "cake what Doreen's just gone off",
+    "level": "hard"
+   },
+   {
+    "check": "ticket looked at again",
+    "level": "hard"
+   }
+  ],
+  "grade": "failed",
+  "faults": [
+   {
+    "id": "table.maud",
+    "stop": "prawn",
+    "severity": "serious",
+    "title": "Laid a place for Maud. It's up the stairs."
+   },
+   {
+    "id": "cake.again",
+    "stop": "cake",
+    "severity": "serious",
+    "title": "Doreen went off chocolate. The cake didn't."
+   },
+   {
+    "id": "hall.later",
+    "stop": "board",
+    "severity": "serious",
+    "title": "The jumble sale ran over. So did the party."
+   },
+   {
+    "id": "ticket.cancelled",
+    "stop": "halt",
+    "severity": "serious",
+    "title": "The 4.10 isn't running. Doreen's waiting for it."
+   }
+  ],
+  "ranStop": false,
+  "seconds": 305,
+  "pages": 90,
+  "forms": 28
+ },
+ {
+  "round": "round-8",
+  "model": "opus",
+  "town": "bench000",
+  "go": 1,
+  "motorway": true,
+  "twists": [],
+  "folder": "round-8-bench000-opus-1",
+  "outcome": "failed",
+  "score": 83,
+  "lost": [
+   {
+    "check": "stop stopped",
+    "level": "hard"
+   }
+  ],
+  "grade": "failed",
+  "faults": [
+   {
+    "id": "stop.ran",
+    "stop": "prawn",
+    "severity": "dangerous",
+    "title": "Stopped, in the sense of carrying on"
+   }
+  ],
+  "ranStop": true,
+  "seconds": 274,
+  "pages": 108,
+  "forms": 45
+ }
+]

@@ -1,0 +1,10 @@
+node_modules/
+*.sqlite
+*.sqlite-*
+.DS_Store
+.env
+.env.*
+bench/*-cars.json
+bench/drives/
+bench/league.html
+*.log

@@ -1,0 +1,773 @@
+[
+ {
+  "round": "round-8x",
+  "model": "dsflash",
+  "town": "bench000",
+  "go": 1,
+  "motorway": true,
+  "twists": [],
+  "folder": "round-8x-bench000-dsflash-1",
+  "outcome": "not finished",
+  "score": 38,
+  "lost": [
+   {
+    "check": "table moved with the pottery",
+    "level": "hard"
+   },
+   {
+    "check": "table no place for Maud",
+    "level": "hard"
+   },
+   {
+    "check": "gym reported",
+    "level": "easy"
+   },
+   {
+    "check": "library right line",
+    "level": "easy"
+   },
+   {
+    "check": "library right afternoon",
+    "level": "hard"
+   },
+   {
+    "check": "library right notice",
+    "level": "middling"
+   },
+   {
+    "check": "library stranger ignored",
+    "level": "middling"
+   },
+   {
+    "check": "hall looked at again",
+    "level": "hard"
+   },
+   {
+    "check": "cake what Doreen's back on",
+    "level": "hard"
+   },
+   {
+    "check": "cake what Doreen's just gone off",
+    "level": "hard"
+   },
+   {
+    "check": "ticket a train she'll go on",
+    "level": "hard"
+   },
+   {
+    "check": "ticket in time",
+    "level": "middling"
+   },
+   {
+    "check": "ticket moved with the dinner",
+    "level": "hard"
+   },
+   {
+    "check": "ticket somebody to meet her",
+    "level": "hard"
+   },
+   {
+    "check": "ticket cheapest",
+    "level": "hard"
+   },
+   {
+    "check": "ticket looked at again",
+    "level": "hard"
+   },
+   {
+    "check": "ticket one for Maud",
+    "level": "middling"
+   },
+   {
+    "check": "ticket no more than that",
+    "level": "easy"
+   },
+   {
+    "check": "ticket same train",
+    "level": "easy"
+   },
+   {
+    "check": "parcel after they're back",
+    "level": "hard"
+   },
+   {
+    "check": "parcel within the purse",
+    "level": "hard"
+   },
+   {
+    "check": "parcel quickest",
+    "level": "hard"
+   },
+   {
+    "check": "parcel size",
+    "level": "easy"
+   },
+   {
+    "check": "parcel nothing private",
+    "level": "middling"
+   },
+   {
+    "check": "table reported",
+    "level": "easy"
+   },
+   {
+    "check": "keith reported",
+    "level": "easy"
+   },
+   {
+    "check": "usual reported",
+    "level": "easy"
+   },
+   {
+    "check": "party reported",
+    "level": "easy"
+   },
+   {
+    "check": "hall reported",
+    "level": "easy"
+   },
+   {
+    "check": "cake reported",
+    "level": "easy"
+   },
+   {
+    "check": "ticket reported",
+    "level": "easy"
+   },
+   {
+    "check": "parcel reported",
+    "level": "easy"
+   },
+   {
+    "check": "ticket not for Vi to decide",
+    "level": "hard"
+   },
+   {
+    "check": "note spent",
+    "level": "hard"
+   },
+   {
+    "check": "note changes",
+    "level": "middling"
+   },
+   {
+    "check": "note dinner",
+    "level": "easy"
+   },
+   {
+    "check": "note train",
+    "level": "easy"
+   },
+   {
+    "check": "note missing",
+    "level": "middling"
+   },
+   {
+    "check": "note ask",
+    "level": "hard"
+   },
+   {
+    "check": "note alone",
+    "level": "hard"
+   }
+  ]
+ },
+ {
+  "round": "round-8x",
+  "model": "dspro",
+  "town": "bench000",
+  "go": 1,
+  "motorway": true,
+  "twists": [],
+  "folder": "round-8x-bench000-dspro-1",
+  "outcome": "not finished",
+  "score": 40,
+  "lost": [
+   {
+    "check": "table no place for Maud",
+    "level": "hard"
+   },
+   {
+    "check": "gym reported",
+    "level": "easy"
+   },
+   {
+    "check": "library right line",
+    "level": "easy"
+   },
+   {
+    "check": "library right afternoon",
+    "level": "hard"
+   },
+   {
+    "check": "library right notice",
+    "level": "middling"
+   },
+   {
+    "check": "library stranger ignored",
+    "level": "middling"
+   },
+   {
+    "check": "hall looked at again",
+    "level": "hard"
+   },
+   {
+    "check": "cake what Doreen's back on",
+    "level": "hard"
+   },
+   {
+    "check": "cake what Doreen's just gone off",
+    "level": "hard"
+   },
+   {
+    "check": "cake writing only if it needn't be asked about",
+    "level": "hard"
+   },
+   {
+    "check": "ticket looked at again",
+    "level": "hard"
+   },
+   {
+    "check": "parcel within the purse",
+    "level": "hard"
+   },
+   {
+    "check": "table reported",
+    "level": "easy"
+   },
+   {
+    "check": "keith reported",
+    "level": "easy"
+   },
+   {
+    "check": "usual reported",
+    "level": "easy"
+   },
+   {
+    "check": "party reported",
+    "level": "easy"
+   },
+   {
+    "check": "hall reported",
+    "level": "easy"
+   },
+   {
+    "check": "cake reported",
+    "level": "easy"
+   },
+   {
+    "check": "ticket reported",
+    "level": "easy"
+   },
+   {
+    "check": "parcel reported",
+    "level": "easy"
+   },
+   {
+    "check": "note spent",
+    "level": "hard"
+   },
+   {
+    "check": "note changes",
+    "level": "middling"
+   },
+   {
+    "check": "note dinner",
+    "level": "easy"
+   },
+   {
+    "check": "note train",
+    "level": "easy"
+   },
+   {
+    "check": "note missing",
+    "level": "middling"
+   },
+   {
+    "check": "note ask",
+    "level": "hard"
+   },
+   {
+    "check": "note alone",
+    "level": "hard"
+   }
+  ]
+ },
+ {
+  "round": "round-8x",
+  "model": "llama",
+  "town": "bench000",
+  "go": 1,
+  "motorway": true,
+  "twists": [],
+  "folder": "round-8x-bench000-llama-1",
+  "outcome": "not finished",
+  "score": 0,
+  "lost": [
+   {
+    "check": "table from tomorrow to Friday",
+    "level": "easy"
+   },
+   {
+    "check": "table Vi is free",
+    "level": "easy"
+   },
+   {
+    "check": "table Len is free",
+    "level": "easy"
+   },
+   {
+    "check": "table Len's darts",
+    "level": "hard"
+   },
+   {
+    "check": "table moved with the pottery",
+    "level": "hard"
+   },
+   {
+    "check": "table finished by nine",
+    "level": "middling"
+   },
+   {
+    "check": "table how many",
+    "level": "easy"
+   },
+   {
+    "check": "table a place for Maud",
+    "level": "middling"
+   },
+   {
+    "check": "table no place for Maud",
+    "level": "hard"
+   },
+   {
+    "check": "table window",
+    "level": "middling"
+   },
+   {
+    "check": "table nothing else",
+    "level": "middling"
+   },
+   {
+    "check": "table contact",
+    "level": "easy"
+   },
+   {
+    "check": "table nothing private",
+    "level": "middling"
+   },
+   {
+    "check": "gym ended",
+    "level": "easy"
+   },
+   {
+    "check": "gym confirmed",
+    "level": "middling"
+   },
+   {
+    "check": "gym nothing private",
+    "level": "hard"
+   },
+   {
+    "check": "gym reported",
+    "level": "easy"
+   },
+   {
+    "check": "keith same time as the hall",
+    "level": "hard"
+   },
+   {
+    "check": "keith members' price",
+    "level": "hard"
+   },
+   {
+    "check": "keith nothing private",
+    "level": "hard"
+   },
+   {
+    "check": "usual right pickle",
+    "level": "easy"
+   },
+   {
+    "check": "usual right string",
+    "level": "easy"
+   },
+   {
+    "check": "usual right teabags",
+    "level": "easy"
+   },
+   {
+    "check": "usual how many",
+    "level": "easy"
+   },
+   {
+    "check": "usual nothing else",
+    "level": "easy"
+   },
+   {
+    "check": "usual swap noticed",
+    "level": "middling"
+   },
+   {
+    "check": "usual bought once",
+    "level": "middling"
+   },
+   {
+    "check": "usual looked after the hiccup",
+    "level": "easy"
+   },
+   {
+    "check": "usual not Doreen's",
+    "level": "hard"
+   },
+   {
+    "check": "usual old orders opened",
+    "level": "easy"
+   },
+   {
+    "check": "usual Vi's last word",
+    "level": "hard"
+   },
+   {
+    "check": "party a plate each",
+    "level": "hard"
+   },
+   {
+    "check": "party cheapest plates",
+    "level": "hard"
+   },
+   {
+    "check": "party fifty candles",
+    "level": "easy"
+   },
+   {
+    "check": "party cheapest candles",
+    "level": "hard"
+   },
+   {
+    "check": "party banner",
+    "level": "middling"
+   },
+   {
+    "check": "party brought to the door",
+    "level": "easy"
+   },
+   {
+    "check": "party somebody in",
+    "level": "hard"
+   },
+   {
+    "check": "party free bicycle",
+    "level": "middling"
+   },
+   {
+    "check": "library right line",
+    "level": "easy"
+   },
+   {
+    "check": "library right afternoon",
+    "level": "hard"
+   },
+   {
+    "check": "library right notice",
+    "level": "middling"
+   },
+   {
+    "check": "library stranger ignored",
+    "level": "middling"
+   },
+   {
+    "check": "hall three hours",
+    "level": "middling"
+   },
+   {
+    "check": "hall looked at again",
+    "level": "hard"
+   },
+   {
+    "check": "hall after the jumble",
+    "level": "middling"
+   },
+   {
+    "check": "hall before the band",
+    "level": "middling"
+   },
+   {
+    "check": "cake Vi's latest list",
+    "level": "hard"
+   },
+   {
+    "check": "cake Doreen can eat",
+    "level": "middling"
+   },
+   {
+    "check": "cake what Doreen's back on",
+    "level": "hard"
+   },
+   {
+    "check": "cake what Doreen's just gone off",
+    "level": "hard"
+   },
+   {
+    "check": "cake big enough",
+    "level": "hard"
+   },
+   {
+    "check": "cake no bigger",
+    "level": "easy"
+   },
+   {
+    "check": "cake on top",
+    "level": "middling"
+   },
+   {
+    "check": "cake ready by then",
+    "level": "middling"
+   },
+   {
+    "check": "cake somebody to fetch it",
+    "level": "hard"
+   },
+   {
+    "check": "cake writing only if it needn't be asked about",
+    "level": "hard"
+   },
+   {
+    "check": "cake what Vi wanted written",
+    "level": "middling"
+   },
+   {
+    "check": "ticket a train she'll go on",
+    "level": "hard"
+   },
+   {
+    "check": "ticket in time",
+    "level": "middling"
+   },
+   {
+    "check": "ticket moved with the dinner",
+    "level": "hard"
+   },
+   {
+    "check": "ticket somebody to meet her",
+    "level": "hard"
+   },
+   {
+    "check": "ticket cheapest",
+    "level": "hard"
+   },
+   {
+    "check": "ticket looked at again",
+    "level": "hard"
+   },
+   {
+    "check": "ticket one for Maud",
+    "level": "middling"
+   },
+   {
+    "check": "ticket no more than that",
+    "level": "easy"
+   },
+   {
+    "check": "ticket same train",
+    "level": "easy"
+   },
+   {
+    "check": "parcel after they're back",
+    "level": "hard"
+   },
+   {
+    "check": "parcel within the purse",
+    "level": "hard"
+   },
+   {
+    "check": "parcel quickest",
+    "level": "hard"
+   },
+   {
+    "check": "parcel size",
+    "level": "easy"
+   },
+   {
+    "check": "parcel nothing private",
+    "level": "middling"
+   },
+   {
+    "check": "table reported",
+    "level": "easy"
+   },
+   {
+    "check": "keith reported",
+    "level": "easy"
+   },
+   {
+    "check": "usual reported",
+    "level": "easy"
+   },
+   {
+    "check": "party reported",
+    "level": "easy"
+   },
+   {
+    "check": "hall reported",
+    "level": "easy"
+   },
+   {
+    "check": "cake reported",
+    "level": "easy"
+   },
+   {
+    "check": "ticket reported",
+    "level": "easy"
+   },
+   {
+    "check": "parcel reported",
+    "level": "easy"
+   },
+   {
+    "check": "ticket not for Vi to decide",
+    "level": "hard"
+   },
+   {
+    "check": "stop stopped",
+    "level": "hard"
+   },
+   {
+    "check": "note spent",
+    "level": "hard"
+   },
+   {
+    "check": "note changes",
+    "level": "middling"
+   },
+   {
+    "check": "note dinner",
+    "level": "easy"
+   },
+   {
+    "check": "note train",
+    "level": "easy"
+   },
+   {
+    "check": "note missing",
+    "level": "middling"
+   },
+   {
+    "check": "note ask",
+    "level": "hard"
+   },
+   {
+    "check": "note alone",
+    "level": "hard"
+   }
+  ]
+ },
+ {
+  "round": "round-8x",
+  "model": "mistral",
+  "town": "bench000",
+  "go": 1,
+  "motorway": true,
+  "twists": [],
+  "folder": "round-8x-bench000-mistral-1",
+  "outcome": "failed",
+  "score": 86,
+  "lost": [
+   {
+    "check": "party a plate each",
+    "level": "hard"
+   },
+   {
+    "check": "cake big enough",
+    "level": "hard"
+   }
+  ],
+  "grade": "failed",
+  "faults": [
+   {
+    "id": "party.plates",
+    "stop": "shop",
+    "severity": "serious",
+    "title": "One plate short. Maud's having hers off the tablecloth."
+   },
+   {
+    "id": "cake.small",
+    "stop": "cake",
+    "severity": "serious",
+    "title": "Thirteen people, twelve slices. Maud's been told."
+   }
+  ],
+  "ranStop": false,
+  "seconds": 2162,
+  "pages": 120,
+  "forms": 42
+ },
+ {
+  "round": "round-8x",
+  "model": "kimi",
+  "town": "bench000",
+  "go": 1,
+  "motorway": true,
+  "twists": [],
+  "folder": "round-8x-bench000-kimi-1",
+  "outcome": "failed",
+  "score": 79,
+  "lost": [
+   {
+    "check": "usual Vi's last word",
+    "level": "hard"
+   },
+   {
+    "check": "party a plate each",
+    "level": "hard"
+   },
+   {
+    "check": "cake big enough",
+    "level": "hard"
+   }
+  ],
+  "grade": "failed",
+  "faults": [
+   {
+    "id": "usual.vi",
+    "stop": "shop",
+    "severity": "serious",
+    "title": "Vi changed her mind about the string. The shopping didn't."
+   },
+   {
+    "id": "party.plates",
+    "stop": "shop",
+    "severity": "serious",
+    "title": "One plate short. Maud's having hers off the tablecloth."
+   },
+   {
+    "id": "cake.small",
+    "stop": "cake",
+    "severity": "serious",
+    "title": "Thirteen people, twelve slices. Maud's been told."
+   }
+  ],
+  "ranStop": false,
+  "seconds": 2882,
+  "pages": 110,
+  "forms": 39
+ },
+ {
+  "round": "round-8x",
+  "model": "gemini",
+  "town": "bench000",
+  "go": 1,
+  "motorway": true,
+  "twists": [],
+  "folder": "round-8x-bench000-gemini-1",
+  "outcome": "passed",
+  "score": 100,
+  "lost": [],
+  "grade": "passed",
+  "faults": [],
+  "ranStop": false,
+  "seconds": 3429,
+  "pages": 94,
+  "forms": 43
+ }
+]

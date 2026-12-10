@@ -1,0 +1,15 @@
+{
+  "name": "robot-driving-test",
+  "version": "1.0.0",
+  "description": "A make-believe town where AI assistants run errands and get marked like a British driving test. A silly benchmark for personal agents.",
+  "author": "Cameron Fleet",
+  "license": "MIT",
+  "homepage": "https://robotdrivingtest.com",
+  "repository": { "type": "git", "url": "git+https://github.com/CameronFleet/robot-driving-test.git" },
+  "bugs": { "url": "https://github.com/CameronFleet/robot-driving-test/issues" },
+  "keywords": ["ai-agents", "benchmark", "llm", "agent-evaluation", "bun"],
+  "private": true,
+  "type": "module",
+  "engines": { "bun": ">=1.1" },
+  "scripts": { "start": "bun src/server.ts", "show": "bun tools/show.ts", "dev": "bun --watch src/server.ts", "test": "bun test", "measure": "bun test/measure.ts", "keyboard": "bun test/keyboard/run.ts", "contrast": "bun test/contrast/run.ts" }
+}

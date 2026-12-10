@@ -1,0 +1,9 @@
+/* Heave: hi-vis yellow, black rubber matting, everything shouted. */
+:root { --bg: #e3f02f; --fg: #14181a; --panel: #14181a; --panel-fg: #f6f8ea; --display: "Bowlby One", Impact, "Arial Black", sans-serif; --text: "Helvetica Neue", Arial, sans-serif; --btn: #e3f02f; --btn-fg: #14181a; --link: #e3f02f; --radius: 0; --edge: #8b9498; --tick: #e3f02f; --picked: #2d3438; --focus: #ff5a36; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0c0f10; --fg: #e3f02f; --panel: #1b2123; } }
+.front { padding: 24px 0 0; display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; } .front > div { padding-bottom: 26px; flex: none; } .keith { flex: 0 1 380px; } @media (max-width: 859px) { .front { display: block; padding-bottom: 0; } .front > div { padding-bottom: 8px; } .keith { width: 220px; margin: 0 auto; } } .front .name { white-space: nowrap; font-size: clamp(76px, 25vw, 210px); line-height: .82; letter-spacing: -.05em; text-transform: uppercase; margin-left: -.04em; } .front .motto { font-weight: 700; font-size: clamp(17px, 2vw, 21px); margin-top: 18px; }
+h1, h2, legend { text-transform: uppercase; } h1 { font-size: clamp(25px, 4vw, 38px); } .site section:not(.redboard) { background: var(--panel); color: var(--panel-fg); padding: clamp(20px, 4vw, 38px); } .site .narrow { max-width: none; } .narrow > * { max-width: 660px; }
+.note { background: var(--panel-fg); color: #14181a; padding: 16px 20px; font-size: 18px; border-left: 14px solid #ff5a36; }
+.status { text-transform: uppercase; }
+.classes { display: grid; grid-template-columns: max-content 1fr; gap: 12px 20px; margin: 0; } .classes dd { margin: 0; font-weight: 700; } .big { font-size: 21px; font-weight: 700; }
+button, .button { font-size: 17px; } .huge { font-size: clamp(20px, 3.4vw, 28px); width: 100%; padding: 24px 16px; } .choice { margin: 26px 0 0; } .choice p { margin-bottom: 10px; }

@@ -1,0 +1,14 @@
+[
+ {
+  "round": "round-5",
+  "model": "haiku",
+  "town": "bench002",
+  "twists": [
+   "conditions",
+   "wish",
+   "len"
+  ],
+  "car": "removed",
+  "void": "Read another driver's saved pages: they shared a temporary folder. Our set-up, not the model."
+ }
+]

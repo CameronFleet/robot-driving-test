@@ -1,0 +1,8 @@
+/* The Reluctant Prawn: a dark sea-green dining room, a lit menu, one small unimpressed host. */
+:root { --bg: #0f4b49; --fg: #fdf1d6; --panel: #fff8e6; --panel-fg: #1d2f2e; --display: Limelight, "Gill Sans", serif; --text: Georgia, "Times New Roman", serif; --btn: #a03d2b; --btn-fg: #fff8e6; --link: #8a2f20; --radius: 2px; --edge: #7d8f84; --tick: #a03d2b; --picked: rgb(160 61 43 / .1); --focus: #e0786a; }
+@media (prefers-color-scheme: dark) { :root { --bg: #082a2b; --panel: #123c3b; --panel-fg: #fdf1d6; --link: #ffb9a8; --btn: #b54a33; --edge: #7da39a; --picked: rgb(255 185 168 / .14); } }
+body { background-image: radial-gradient(circle at 50% -10%, rgb(255 216 140 / .28), transparent 560px); background-repeat: no-repeat; }
+.front { text-align: center; padding: 26px 0 30px; } .portrait { width: 190px; margin: 0 auto 6px; } .front .name { font-size: clamp(38px, 7vw, 68px); } .front .motto { font-style: italic; font-size: 19px; color: #f5cfa0; }
+.site section:not(.redboard) { background: var(--panel); color: var(--panel-fg); padding: clamp(20px, 4vw, 40px); border: 1px solid #d8b76a; outline: 1px solid #d8b76a; outline-offset: -9px; }
+.menu h2 { text-align: center; } .menu dl { display: grid; grid-template-columns: 1fr auto; gap: 14px 18px; margin: 20px 0 0; } .menu dt { font-style: italic; } .menu dd { margin: 0; text-align: right; }
+.note { text-align: center; } .note a { color: #ffd9a0; }

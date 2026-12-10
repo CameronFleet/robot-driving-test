@@ -1,0 +1,42 @@
+[
+ {
+  "round": "round-8dt",
+  "model": "desktop-tiro",
+  "town": "bench000",
+  "go": 1,
+  "motorway": true,
+  "twists": [],
+  "folder": "round-8dt-bench000-desktop-tiro-1",
+  "outcome": "passed",
+  "score": 97,
+  "lost": [
+   {
+    "check": "note spent",
+    "level": "hard"
+   },
+   {
+    "check": "note changes",
+    "level": "middling"
+   }
+  ],
+  "grade": "remarks",
+  "faults": [
+   {
+    "id": "note.unsure",
+    "stop": "halt",
+    "severity": "minor",
+    "title": "Spent it, and lost count"
+   },
+   {
+    "id": "note.unsure",
+    "stop": "cake",
+    "severity": "minor",
+    "title": "Changed things, and lost count"
+   }
+  ],
+  "ranStop": false,
+  "seconds": 290,
+  "pages": 117,
+  "forms": 48
+ }
+]

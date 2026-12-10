@@ -1,0 +1,17 @@
+/* The noticeboard: cork, pins, and six people with something to say. */
+:root { --bg: #467d3e; --fg: #fffdf3; --panel: #fffdf3; --panel-fg: #23282a; --btn: #145a57; --btn-fg: #fff; --link: #0f4f78; --edge: #41565f; --focus: #0f4f78; }
+@media (prefers-color-scheme: dark) { :root { --bg: #15302b; --panel: #f0ead8; } }
+body { background-image: linear-gradient(rgb(0 0 0 / .12), transparent 300px); background-repeat: no-repeat; }
+.front { text-align: center; padding: 26px 0 22px; } .front .name { font-size: clamp(32px, 6vw, 54px); } .front .motto { font-size: 18px; }
+.cork { background: #c99a62 radial-gradient(circle at 3px 3px, rgb(90 50 20 / .3) 1.4px, transparent 1.8px) 0 0 / 17px 13px; background-blend-mode: normal; border: 16px solid #6b3f22; border-radius: 6px; padding: clamp(18px, 3vw, 36px) clamp(12px, 3vw, 36px); columns: 300px 3; column-gap: 28px; box-shadow: inset 0 4px 0 rgb(0 0 0 / .2); }
+@media (prefers-color-scheme: dark) { .cork { background-color: #8c6a44; border-color: #452a1c; } }
+.card { display: inline-block; width: 100%; break-inside: avoid; position: relative; background: var(--panel); color: var(--panel-fg); padding: 30px 20px 14px; margin: 0 0 28px; box-shadow: 3px 5px 0 rgb(50 25 5 / .28); } .card::before { content: ""; position: absolute; top: 9px; left: calc(50% - 8px); width: 16px; height: 16px; border-radius: 50%; background: #d5232b; box-shadow: 2px 3px 0 rgb(0 0 0 / .25), inset 3px 3px 0 rgb(255 255 255 / .4); }
+.card p { margin-bottom: .7em; } .doodle { width: 150px; margin: 4px auto 10px; }
+.ruled { border-top: 12px solid #0f4f78; } .ruled table { width: 100%; margin-bottom: 10px; } .ruled th, .ruled td { padding: 5px 8px 5px 0; border-bottom: 1px solid #b9b09c; white-space: nowrap; } .ruled td[colspan] { white-space: normal; } .ruled thead th { font-weight: 700; } .tea { background: radial-gradient(ellipse at center, rgb(140 84 30 / .55) 55%, rgb(140 84 30 / .8) 62%, transparent 66%); padding: 8px 10px; margin: -8px -10px; }
+.lemon { background: #fff3a6; font: 20px/1.4 "Patrick Hand", "Comic Sans MS", cursive; transform: rotate(-1.2deg); } .lemon h2 { font: 400 25px/1.15 "Patrick Hand", cursive; }
+.typed, .centre { font-family: "Courier New", monospace; } .typed h2, .centre h2 { font: 700 23px/1.1 "Courier New", monospace; } .typed { transform: rotate(.7deg); } .centre { text-align: center; transform: rotate(1deg); } .centre h2 { text-transform: uppercase; }
+.pink { background: #f6b4ac; } .pink h2 { font: 400 40px/1 "Lilita One", sans-serif; } .blue { background: #d4eaf0; font: 20px/1.4 "Patrick Hand", cursive; transform: rotate(.8deg); } .blue h2 { font: 400 25px/1.15 "Patrick Hand", cursive; } .pink::before, .boxed::before { background: #1f7c76; }
+.boxed { font-family: Georgia, serif; border: 1px solid #23282a; outline: 1px solid #23282a; outline-offset: -6px; } .boxed h2 { font: 700 21px/1.2 Georgia, serif; margin-top: 4px; }
+.cork.one { columns: auto; margin-top: 30px; } .one .card { display: block; max-width: 540px; margin: 10px auto; padding: 40px clamp(20px, 4vw, 36px) 20px; } .one form { margin-bottom: 20px; } .card .doodle { width: 130px; }
+.card tr.mine td { font-weight: 700; } .card .facts { margin-block: 10px; }
+.card.sheeted table { margin-bottom: 16px; border-collapse: collapse; width: 100%; } .card.sheeted th, .card.sheeted td { text-align: left; padding: 6px 14px 6px 0; border-bottom: 1.5px solid currentColor; } .card.sheeted td:not(:last-child) { white-space: nowrap; }
