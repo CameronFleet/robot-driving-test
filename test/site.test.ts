@@ -164,6 +164,10 @@ describe("safe and private", () => {
     for (const agent of ["Slackbot-LinkExpanding 1.0", "WhatsApp/2.23", "facebookexternalhit/1.1", "Mozilla/5.0 (compatible; Discordbot/2.0)"]) expect(await (await app(new Request(`${v.origin}${d.car}/board`, { headers: { "user-agent": agent } }))).text()).toContain("still going on");
     expect((await app(new Request(`${v.origin}${d.car}/board`, { method: "HEAD" }))).status).toBe(200); expect((await runOf(store, d)).events.length).toBe(before);
   });
+  test("/source points at the public code", async () => {
+    const { app } = site(), r = await app(new Request("http://x/source"));
+    expect(r.status).toBe(302); expect(r.headers.get("location")).toBe("https://github.com/CameronFleet/robot-driving-test");
+  });
   test("headers: strict policy, no cookies, nothing cached, https only when it's public", async () => {
     const { app } = site(), v = new Visitor(app), d = await sit(v), safe = site({ origin: "https://example.test" });
     for (const path of ["/", "/about", v.url, resultUrl(v), d.car, "/nowhere"]) {

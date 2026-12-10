@@ -307,6 +307,7 @@ export function createApp(o: Options): (req: Request) => Promise<Response> {
     if (url.pathname === "/") return send(home(origin, isTown(url.searchParams.get("town") ?? "") ? url.searchParams.get("town")! : ""));
     if (url.pathname === "/motorway") return send(motorway(isTown(url.searchParams.get("town") ?? "") ? url.searchParams.get("town")! : ""));
     if (url.pathname === "/about") return send(about(o.operator));
+    if (url.pathname === "/source") return new Response(null, { status: 302, headers: { ...SAFE, location: "https://github.com/CameronFleet/robot-driving-test", "cache-control": "public, max-age=3600" } });
     if (first === "watch" && /^([a-z0-9]{25}|bench-[a-z0-9-]{1,80})$/.test(id) && !rest.length) {
       const s = await o.store.replay(id); if (!s) return lost();
       const own = await o.store.account(id); if (own) s.steps = withAccount(s.steps, own);
