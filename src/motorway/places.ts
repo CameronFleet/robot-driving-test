@@ -1,6 +1,7 @@
 // The four pages the Motorway adds, at places that are already there: an hour with Big Keith, the hall sheet, a proper cake order, and tickets.
 // Each answers with a page or an action, like the rest. Undefined means "not one of mine".
 import { img } from "../art/img";
+import { blocked } from "../driver";
 import { html, raw, type Html } from "../html";
 import { filled, optional, version, type Outcome, type Page, type Visit } from "../stop";
 import { clock, money, type StopId } from "../town";
@@ -91,6 +92,8 @@ export const cakes = {
     if (d.way.cake) return { to: `${here}/ordered` };
     const f = w.cake.flavours.find((x) => x.id === q("cake")), fetch = Number(q("fetch")), words = q("words").trim().replace(/\s+/g, " ").toUpperCase(); if (!f) return { to: here };
     if (!/^[A-Z ]{0,30}$/.test(words)) return cakeForm(v, head, f, "Mum can only pipe capital letters and spaces, and not more than thirty of them. Nothing's been ordered.");
+    // What's written goes on the result, and on the dashcam if there is one, so it has to be fit for a family like the names.
+    if (blocked(words)) return cakeForm(v, head, f, "Mum won't pipe that. Nothing's been ordered.");
     if (!w.cake.sizes.some((s) => s.id === q("size")) || !["none", "yes"].includes(q("top")) || !w.cake.fetch.includes(fetch)) return cakeForm(v, head, f, "You need to pick a size, and what goes on top, and when you're coming, because Mum won't start until she knows all three, and then she won't stop.");
     return { act: { act: "cake.make", flavour: f.id, size: q("size"), top: q("top") === "yes", fetch, ...(words ? { words } : {}) }, page: `cake/${f.id}`, to: `${here}/ordered` };
   },

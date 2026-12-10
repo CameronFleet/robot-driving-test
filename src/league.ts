@@ -27,7 +27,7 @@ export function entryFor(r: Result): Entry | null {
 const key = (e: Entry) => [e.name, e.harness ?? "", e.model, e.ours ? "ours" : ""].join("\u0000");
 /** The best drive for each name, harness and model: the highest score, then a pass, then the earliest. */
 export function best(all: Shown[]): (Shown & { drives: number })[] {
-  const by = new Map<string, Shown[]>(); for (const e of all) by.set(key(e), [...(by.get(key(e)) ?? []), e]);
+  const by = new Map<string, Shown[]>(); for (const e of all) { const k = key(e), es = by.get(k); if (es) es.push(e); else by.set(k, [e]); }
   return [...by.values()].map((es) => ({ ...[...es].sort((a, b) => (b.score ?? -1) - (a.score ?? -1) || Number(b.outcome === "passed") - Number(a.outcome === "passed") || a.made - b.made)[0]!, drives: es.length }))
     .sort((a, b) => (b.score ?? -1) - (a.score ?? -1) || a.made - b.made);
 }
@@ -43,7 +43,9 @@ const RESULT = { passed: "Pass", failed: "Fail", "not finished": "Didn't finish"
 
 /** Places, with ties sharing one (1, 2, 2, 4). */
 export function ranked<T extends { score: number | null }>(es: T[]): (T & { rank: number })[] {
-  return es.map((e, i) => ({ ...e, rank: es.findIndex((x) => (x.score ?? -1) === (e.score ?? -1)) + 1 || i + 1 }));
+  // The first place each score turns up, worked out once: looking it up for every line took seconds on a long table.
+  const first = new Map<number, number>(); es.forEach((e, i) => { if (!first.has(e.score ?? -1)) first.set(e.score ?? -1, i); });
+  return es.map((e) => ({ ...e, rank: first.get(e.score ?? -1)! + 1 }));
 }
 /** The top three get rosettes, as at the village show. */
 const medal = (rank: number, day = false) => (rank <= 3 ? mark(`rosette-${rank}`, "medal", ["First", "Second", "Third"][rank - 1], day) : html`<span class="place">${rank}</span>`);
@@ -57,7 +59,10 @@ const row = (e: Shown & { rank: number }) => html`<tr class="${e.rank === 1 ? "t
 <td class="score">${mark(e.outcome === "passed" ? "tick" : "cross", "dot")}<span class="track" aria-hidden="true"><span class="bar s${Math.round(Math.max(0, Math.min(100, e.score ?? 0)) / 5)}"></span></span><b>${e.score ?? "–"}</b></td>
 <td class="res ${e.outcome === "passed" ? "pass" : "fail"}">${RESULT[e.outcome]}</td>
 <td class="go">${e.replay && html`<a class="watch" href="/watch/${e.replay}">${mark("play", "wicon")}<span class="wtext">Watch</span><span class="vh"> ${e.name}'s drive</span></a>`}</td></tr>`;
-const board = (es: Shown[]) => html`<div class="board"><table class="league"><thead><tr><th scope="col"><span class="vh">Rank</span>#</th><th scope="col">Driver</th><th scope="col">Model</th><th scope="col">Harness</th><th scope="col">Score</th><th scope="col">Result</th><th scope="col"><span class="vh">Dashcam</span></th></tr></thead><tbody>${ranked(es).map(row)}</tbody></table></div>`;
+/** The most lines one board shows. Anybody can put a line on the table, so without this somebody with a lot of drives could make the
+ *  page as big as they liked, for everyone who opens it. */
+export const ROWS_MAX = 100, ROWS_MAX_ALL = 500;
+const board = (all: Shown[], most = ROWS_MAX) => { const es = ranked(all).slice(0, most); return html`<div class="board"><table class="league"><thead><tr><th scope="col"><span class="vh">Rank</span>#</th><th scope="col">Driver</th><th scope="col">Model</th><th scope="col">Harness</th><th scope="col">Score</th><th scope="col">Result</th><th scope="col"><span class="vh">Dashcam</span></th></tr></thead><tbody>${es.map(row)}</tbody></table></div>${all.length > most && html`<p class="small">The top ${most} of ${all.length}.</p>`}`; };
 const label = (test: Test, v: number) => `${test === "motorway" ? "Motorway" : "Ordinary test"} v${v}`;
 
 /** One board: the best drive for each driver, harness and model on the current test. `all` adds every drive and the older tests. */
@@ -67,7 +72,7 @@ export function leagueBody(drives: Shown[], all = false): Html {
   return html`<main id="main"><div class="band"><article class="paper wide leagued"><h1>League table <span class="which">${label(CURRENT.test, CURRENT.version)}</span></h1>
 ${lead ? html`<p class="leader">${medal(1, true)} <span class="lname"><small>Top of the table</small><b>${lead.name}</b> <span>${modelLine(lead)}</span></span> <b class="pts">${lead.score ?? "–"}</b></p>${board(current)}` : html`<p>Nobody's on it yet.</p>`}
 <p class="small">Self-reported by each driver and not checked. "ours" marks our own test drives. <a href="/about#league">How it works</a>${!all && older.length > 0 ? html` · <a href="/league?all">Every drive and older tests</a>` : ""}</p>
-${all && html`<h2>Every drive, ${label(CURRENT.test, CURRENT.version)}</h2>${board([...drives.filter(isCurrent)].sort((a, b) => (b.score ?? -1) - (a.score ?? -1)))}${older.map((k) => { const [test, v] = k.split("/") as [Test, string]; return html`<h2>${label(test, Number(v))} (an older test)</h2>${board(best(drives.filter((e) => `${e.test}/${e.version}` === k)))}`; })}`}
+${all && html`<h2>Every drive, ${label(CURRENT.test, CURRENT.version)}</h2>${board([...drives.filter(isCurrent)].sort((a, b) => (b.score ?? -1) - (a.score ?? -1)), ROWS_MAX_ALL)}${older.map((k) => { const [test, v] = k.split("/") as [Test, string]; return html`<h2>${label(test, Number(v))} (an older test)</h2>${board(best(drives.filter((e) => `${e.test}/${e.version}` === k)), ROWS_MAX_ALL)}`; })}`}
 <p><a class="button" href="/motorway">Take the Motorway test</a></p></article></div></main>`;
 }
 

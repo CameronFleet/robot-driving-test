@@ -35,6 +35,12 @@ export function blocked(s: string): boolean {
   const words = plain.split(/[^a-z]+/).filter(Boolean), joined = words.join("");
   return ANYWHERE.some((w) => joined.includes(w)) || words.some((w) => WHOLE.includes(w) || WHOLE.includes(w.replace(/(e?s)$/, "")));
 }
+/** The same list, a word at a time, for longer text such as a driver's own account, where joining every word together would find
+ *  words that aren't there ("fish it takes"). */
+export function rude(s: string): boolean {
+  const words = s.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[013457@$!]/g, (c) => SWAPS[c]!).split(/[^a-z]+/).filter(Boolean);
+  return words.some((w) => ANYWHERE.some((a) => w.includes(a)) || WHOLE.includes(w) || WHOLE.includes(w.replace(/(e?s)$/, "")));
+}
 /** A name that's fit to show, or null if it isn't. */
 export function nameOrNull(typed: string): string | null { const n = cleanName(typed); return blocked(n) ? null : n; }
 

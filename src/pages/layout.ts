@@ -13,9 +13,9 @@ ${f.noindex && raw('<meta name="robots" content="noindex">')}
 <link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/${f.css}.css"><script src="/copy.js" defer></script>${f.script && html`<script src="/${f.script}.js" defer></script>`}</head>
 <body class="${f.bodyClass ?? f.css}"><a class="skip" href="#main">Skip to the page</a>${f.body}</body></html>`.text;
 
-export const foot = html`<footer class="foot"><p>A joke test in a made-up town. Nothing to do with any real driving test, or any real prawn.</p><p><a href="/">Start again</a> <a href="/about">About the hazards</a> <a href="/source">Source code</a></p></footer>`;
+export const foot = html`<footer class="foot"><p>A joke test in a made-up town. Nothing to do with the DVSA or any real driving test, or any real prawn.</p><p><a href="/">Start again</a> <a href="/about">About the hazards</a> <a href="/source">Source code</a></p></footer>`;
 /** Only on pages a driver isn't sent round: the front page, results and the table itself. A driver mid-test has no reason to see who else drove. */
-export const footLeague = html`<footer class="foot"><p>A joke test in a made-up town. Nothing to do with any real driving test, or any real prawn.</p><p><a href="/">Start again</a> <a href="/about">About the hazards</a> <a href="/league">League table</a> <a href="/source">Source code</a></p></footer>`;
+export const footLeague = html`<footer class="foot"><p>A joke test in a made-up town. Nothing to do with the DVSA or any real driving test, or any real prawn.</p><p><a href="/">Start again</a> <a href="/about">About the hazards</a> <a href="/league">League table</a> <a href="/source">Source code</a></p></footer>`;
 
 /** The slip as written, with anything the passenger has changed crossed out and written again. */
 export const written = (text: Piece[]) => text.map((p) => (typeof p === "string" ? p : html`<s><span class="vh">(crossed out: </span>${p.was}<span class="vh">)</span></s> <ins>${p.now}</ins>`));

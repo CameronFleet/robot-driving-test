@@ -113,5 +113,26 @@ export class SqliteStore implements Store {
     }).immediate();
     this.forget();
   }
+  /** For whoever runs the site, when something on the table shouldn't be there (src/takedown.ts). `id` is a line, a result, a dashcam
+   *  (from /watch/...) or a car (from /t/...). Takes the line, its dashcam, the driver's own account and the result. Our own lines stay.
+   *  Says how many things went. */
+  takeDown(id: string): number {
+    let gone = 0;
+    this.db.transaction(() => {
+      const car = this.db.query("SELECT result FROM runs WHERE id = ?").get(id) as { result: string | null } | null;
+      const ids = [id, ...(car?.result ? [car.result] : [])];
+      for (const x of ids) {
+        const lines = this.db.query("SELECT id, result, json_extract(body, '$.replay') AS replay FROM league WHERE ours IS NULL AND (id = ? OR result = ? OR json_extract(body, '$.replay') = ?)").all(x, x, x) as { id: string; result: string | null; replay: string | null }[];
+        for (const l of lines) {
+          if (l.replay) gone += this.db.query("DELETE FROM accounts WHERE replay = ?").run(l.replay).changes + this.db.query("DELETE FROM replays WHERE id = ?").run(l.replay).changes;
+          gone += this.db.query("DELETE FROM league WHERE id = ?").run(l.id).changes;
+          if (l.result) gone += this.db.query("DELETE FROM results WHERE id = ?").run(l.result).changes;
+        }
+        gone += this.db.query("DELETE FROM results WHERE id = ?").run(x).changes;
+      }
+    }).immediate();
+    this.forget();
+    return gone;
+  }
   close() { this.db.close(); }
 }

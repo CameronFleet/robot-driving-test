@@ -1,3 +1,4 @@
+import { rude } from "./driver";
 // A driver's own account of a drive: what it said or thought, line by line, added afterwards by whoever holds the car's link.
 // Only text, only so much, scrubbed of anything that looks private before it's kept, and placed against the site's own timestamps.
 export const SESSION_MAX = 200_000, LINE_MAX = 1000, LINES_MAX = 2000;
@@ -51,6 +52,8 @@ export function alignSession(lines: { at: When; text: string }[], started: numbe
   const kept = lines.map((l) => {
     const raw = ("abs" in l.at ? l.at.abs - started : l.at.rel) + offset * 1000, t = Math.max(0, Math.min(last, raw));
     const near = sorted.reduce((b, m) => (Math.abs(m - t) < Math.abs(b - t) ? m : b), sorted[0] ?? 0), s = scrub(l.text); removed += s.removed;
+    // It's shown to anyone on the dashcam, so a line with a slur in it goes, like a name would.
+    if (rude(s.text)) { removed++; return { t: near, text: REMOVED }; }
     return { t: near, text: s.text };
   }).sort((a, b) => a.t - b.t);
   return { kept, removed };
